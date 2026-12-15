@@ -14,23 +14,62 @@ Aucun chemin JavaFX ni option VM à configurer : Maven télécharge la bonne ver
 
 ## 2. Structure du projet
 
-Les sources se trouvent directement dans src/ (et non dans src/main/java).
-Le pom.xml le déclare avec :
+Les sources se trouvent directement dans `src/` (et non dans `src/main/java`).
+Le fichier `pom.xml` le déclare de la manière suivante :
 
-<sourceDirectory>src</sourceDirectory>
+```xml
+<build>
+    <sourceDirectory>src</sourceDirectory>
+</build>
+```
 
+```text
 EcoCollecte/
 ├── pom.xml
 ├── README.md
 └── src/
-├── model/ Utilisateur, Citoyen, AgentCollecte, Administrateur,
-│ Conteneur, Plastique, Verre, Organique, Signalement,
-│ Tournee, Collecte, StatutTournee
-├── service/ Interfaces IGestion...
-├── controller/ Gestionnaires, ServiceNotification, DonneesTest
-└── view/ Lanceur (main), EcoCollecteApp, Ecran..., Apparence,
-PanneauStatistiques, CelluleConteneur, CelluleCollecte,
-FabriqueCellule..., MainConsole
+    ├── model/
+    │   ├── Utilisateur.java
+    │   ├── Citoyen.java
+    │   ├── AgentCollecte.java
+    │   ├── Administrateur.java
+    │   ├── Conteneur.java
+    │   ├── Plastique.java
+    │   ├── Verre.java
+    │   ├── Organique.java
+    │   ├── Signalement.java
+    │   ├── Tournee.java
+    │   ├── Collecte.java
+    │   └── StatutTournee.java
+    ├── service/
+    │   ├── IGestionAuthentification.java
+    │   ├── IGestionConteneur.java
+    │   ├── IGestionSignalement.java
+    │   ├── IGestionStatistiques.java
+    │   └── IGestionTournee.java
+    ├── controller/
+    │   ├── GestionnaireAuthentification.java
+    │   ├── GestionnaireConteneur.java
+    │   ├── GestionnaireSignalement.java
+    │   ├── GestionnaireStatistiques.java
+    │   ├── GestionnaireTournee.java
+    │   ├── ServiceNotification.java
+    │   └── DonneesTest.java
+    └── view/
+        ├── Lanceur.java
+        ├── EcoCollecteApp.java
+        ├── EcranConnexion.java
+        ├── EcranCitoyen.java
+        ├── EcranAgent.java
+        ├── EcranAdministrateur.java
+        ├── Apparence.java
+        ├── PanneauStatistiques.java
+        ├── CelluleConteneur.java
+        ├── CelluleCollecte.java
+        ├── FabriqueCelluleConteneur.java
+        ├── FabriqueCelluleCollecte.java
+        └── MainConsole.java
+```
 
 ## 3. Lancer l'application (méthode la plus fiable)
 
