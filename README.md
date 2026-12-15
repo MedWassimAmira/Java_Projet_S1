@@ -1,4 +1,4 @@
-# EcoCollecte : lancer le projet (guide pour l'enseignant)
+# EcoCollecte : Projet Java
 
 Projet intégré COO–POO, 2BI, IHEC Carthage.
 Java 25 + JavaFX 27.0.1 + Maven. Interface en code Java pur (sans FXML).
