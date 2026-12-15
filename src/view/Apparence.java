@@ -1,3 +1,13 @@
+package view;
+
+import java.util.ArrayList;
+
+import javafx.scene.control.ComboBox;
+import javafx.scene.control.Label;
+import javafx.scene.control.ListView;
+import model.Conteneur;
+import service.IGestionConteneur;
+
 /**
  * Charte graphique (une couleur par type de déchet) et petites méthodes d'affichage
  * réutilisées par tous les écrans. Aucune règle de gestion ici : uniquement de la présentation.
@@ -23,7 +33,7 @@ public class Apparence {
     public static final String ORGANIQUE_FORT = "#7B4B2A";
     public static final String ORGANIQUE_CLAIR = "#EFE0D1";
 
-    /
+
     public static final String STYLE_TITRE_BANDEAU = "-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;";
     public static final String STYLE_TITRE = "-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: " + VERT_FONCE + ";";
     public static final String STYLE_BOUTON_PRINCIPAL = "-fx-background-color: " + VERT_FONCE

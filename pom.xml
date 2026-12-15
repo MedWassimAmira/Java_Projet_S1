@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  NOUVEAU (hors cours) : Maven et le fichier pom.xml
-  Explication : Maven est un outil de construction de projet. Ce fichier décrit le projet
-    (nom, version de Java) et ses DÉPENDANCES : Maven télécharge tout seul JavaFX, dans la
-    bonne version pour Windows, Linux ou macOS. Il n'y a aucun chemin à saisir à la main.
-  À rechercher : "maven pom.xml dependencies", "javafx maven intellij"
--->
+
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -35,6 +29,7 @@
     </dependencies>
 
     <build>
+        <sourceDirectory>src</sourceDirectory>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
